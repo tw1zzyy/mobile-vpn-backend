@@ -1,0 +1,13 @@
+---
+
+### **2. Create a .gitignore**
+Before pushing, you must ensure you don't upload temporary files, secrets, or database data. Create a `.gitignore` file in the root:
+
+```text
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+postgres_data/
+venv/
+.DS_Store
